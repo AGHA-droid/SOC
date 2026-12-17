@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+psycopg[binary]
+redis
+websockets
+python-dotenv
